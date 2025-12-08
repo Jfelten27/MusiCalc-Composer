@@ -1,2 +1,2 @@
 # MusiCalc-Composer
-Sheet music editor for the HP Prime graphing calculator
+Cross-platform sheet music editor for graphing calculators
